@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" aria-label="Site header">
+        <h1>Picture Holder</h1>
+        <p>A lightweight, client-side image gallery with upload, search, drag-and-drop, and lightbox.</p>
+    </header>
+    <main class="container" aria-label="Gallery container">
+        <section class="controls" aria-label="Gallery controls">
+            <div class="upload-area" id="uploadArea" tabindex="0" aria-label="Upload area">
+                <input type="file" id="fileInput" accept="image/*" multiple style="display:none" />
+                <span class="upload-icon" aria-hidden="true">📷</span>
+                <span>Click or drop images here to upload</span>
+            </div>
+      <button id="clearBtn" class="btn" type="button" title="Clear gallery">Clear gallery</button>
+      <input id="search" class="search" type="search" placeholder="Search by name or tag…" aria-label="Search images" />
+    </section>
+
+    <section class="gallery" id="gallery" aria-label="Image gallery" role="list">
+      <!-- Image items injected here -->
+    </section>
+
+    <div class="hint" id="hint" aria-live="polite">
+      Drag images to reorder. Use the search box to filter. Click an image to view.
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" aria-label="Image viewer" tabindex="-1">
+    <button class="lb-close" id="lbClose" aria-label="Close">✖</button>
+    <img id="lbImg" src="" alt="Selected" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    
+</body>
+</html>
